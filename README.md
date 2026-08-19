@@ -115,4 +115,3 @@ O frontend React que consome esta API está em um repositório separado:
 - [x] Fase 2 — Banco de dados modelado
 - [x] Fase 3 — API REST funcionando
 - [x] Fase 4 — Relatório diário implementado
-- [ ] Fase 5 — Refinamentos e uso diário
